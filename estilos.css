@@ -1,0 +1,524 @@
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+header {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  padding: 20px;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: limegreen;
+}
+
+h2 {
+  color: darkgreen;
+  text-align: center;
+  margin-top: 40px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.t{
+
+  color: rgb(182, 182, 182);
+  text-align: center;
+  border: solid black 2px;
+  margin-top: 40px;
+  font-size: 26px;
+  font-weight: bold;
+
+}
+
+
+.contenedor-tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  padding: 30px;
+}
+
+.tarjeta-materia {
+  background: white;
+  border-radius: 14px;
+  width: 300px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  text-align: center;
+  font-weight: bold;
+  font-size: 17px;
+  max-height: 60px;
+  padding: 20px 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+.tarjeta-materia:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.tarjeta-materia.activo {
+  max-height: 450px;
+  background: #f9fff9;
+}
+
+.contenido-tarjeta {
+  display: none;
+  margin-top: 15px;
+  font-size: 15px;
+  text-align: left;
+  color: #333;
+  padding: 10px 15px;
+}
+
+.tarjeta-materia.activo .contenido-tarjeta {
+  display: block;
+}
+
+.faq {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 5px 15px rgba(0, 100, 0, 0.3);
+}
+
+.pregunta {
+  margin-bottom: 20px;
+  border-left: 5px solid darkgreen;
+  padding-left: 15px;
+  transition: 0.3s;
+  border-radius: 6px;
+}
+
+.pregunta h3 {
+  color: darkgreen;
+  cursor: pointer;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+
+.pregunta:hover {
+  background: #f0fff0;
+}
+
+.respuesta {
+  display: none;
+  padding-left: 15px;
+  font-size: 15px;
+  color: #222;
+  line-height: 1.5;
+}
+
+.pregunta.activo .respuesta {
+  display: block;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.aulas {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.aula {
+  border: 2px solid darkgreen;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  background: white;
+  transition: 0.3s;
+}
+
+.aula:hover {
+  box-shadow: 0 5px 15px rgba(0, 128, 0, 0.3);
+}
+
+.encabezado {
+  background: darkgreen;
+  color: white;
+  padding: 15px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.encabezado:hover {
+  background: green;
+}
+
+.contenido {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.6s ease;
+  background: #f9f9f9;
+  padding: 0 15px;
+}
+
+.contenido img {
+  width: 100%;
+  margin: 10px 0;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.contenido img:hover {
+  transform: scale(1.03);
+}
+
+.aula.activa .contenido {
+  max-height: 1000px;
+  padding: 15px;
+}
+
+body.matrix-fondo {
+  background: black;
+  color: #00ff00;
+  font-family: "Courier New", monospace;
+}
+
+#matrix {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+}
+
+.matrix-texto {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #00ff00;
+  font-size: 2rem;
+  text-shadow: 0 0 12px #00ff00;
+  animation: parpadeo 1.8s infinite alternate;
+  margin-top: 20px;
+}
+
+@keyframes parpadeo {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+.contenedor-login {
+  position: relative;
+  z-index: 2;
+  background: rgba(0, 30, 0, 0.85);
+  border: 2px solid #00ff00;
+  border-radius: 12px;
+  padding: 35px;
+  width: 340px;
+  text-align: center;
+  margin: 50px auto;
+  box-shadow: 0 0 25px #00ff00;
+}
+
+.botones-login {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.botones-login button {
+  background: black;
+  border: 1px solid #00ff00;
+  color: #00ff00;
+  padding: 10px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.botones-login button.activo {
+  background: #00ff00;
+  color: black;
+}
+
+.botones-login button:hover {
+  transform: scale(1.05);
+}
+
+.formulario {
+  display: none;
+  flex-direction: column;
+  text-align: left;
+  animation: fadeIn 0.5s ease;
+}
+
+.formulario.activo {
+  display: flex;
+}
+
+label {
+  color: #00ff00;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+input {
+  background: black;
+  border: 1px solid #00ff00;
+  color: #00ff00;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+button[type="submit"] {
+  background: #00ff00;
+  color: black;
+  font-weight: bold;
+  border: none;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+  background: white;
+  color: darkgreen;
+}
+
+.olvide {
+  color: #ff4040;
+  margin-top: 10px;
+  text-align: right;
+  font-size: 14px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.olvide:hover {
+  color: red;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+#btnLogin {
+  margin-left: 15px;
+}
+#matrix {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.bienvenida h2 {
+  color: #00ff00;
+  font-size: 1.8rem;
+  text-align: center;
+  text-shadow: 0 0 15px #00ff00;
+  margin-bottom: 25px;
+  animation: parpadeo 2s infinite alternate;
+}
+
+.botones-login button#btn-login.activo {
+  background: #00ff00;
+  font-size: 1.2rem;
+  padding: 15px 40px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 0 20px #00ff00;
+  transition: all 0.3s ease;
+}
+
+.botones-login button#btn-login.activo:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 35px #00ff00, 0 0 50px #00ff00;
+}
+.contenedor-inscripcion {
+  position: relative;
+  z-index: 2;
+  background: rgba(0, 30, 0, 0.85);
+  border: 2px solid #00ff00;
+  border-radius: 12px;
+  padding: 40px;
+  width: 600px;
+  margin: 80px auto;
+  color: #00ff00;
+  box-shadow: 0 0 25px #00ff00;
+  text-align: center;
+  animation: fadeIn 1.2s ease;
+}
+
+.contenedor-inscripcion h2 {
+  color: #00ff00;
+  text-shadow: 0 0 10px #00ff00;
+  margin-bottom: 10px;
+}
+
+.descripcion {
+  font-size: 1rem;
+  color: #aaffaa;
+  margin-bottom: 25px;
+}
+
+.formulario-inscripcion {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+.formulario-inscripcion label {
+  font-weight: bold;
+  color: #00ff00;
+}
+
+.formulario-inscripcion input,
+.formulario-inscripcion select,
+.formulario-inscripcion textarea {
+  background: transparent;
+  border: 1px solid #00ff00;
+  color: #00ff00;
+  padding: 10px;
+  border-radius: 6px;
+  font-family: "Courier New", monospace;
+}
+
+.btn-inscribirme {
+  background: #00ff00;
+  color: black;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.btn-inscribirme:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #00ff00;
+}
+.perfil-usuario {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 50, 0, 0.9);
+  border-bottom: 2px solid #00ff00;
+  color: #00ff00;
+  padding: 10px 20px;
+  gap: 10px;
+  font-family: "VT323", monospace;
+  font-size: 1.5em;
+}
+
+.perfil-usuario img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid #00ff00;
+}
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  font-family: 'Press Start 2P', monospace;
+}
+
+.miniperfil {
+  position: fixed;
+  top: 15px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  color: limegreen;
+  padding: 10px 15px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 0 10px limegreen;
+}
+
+.miniperfil .avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 2px solid limegreen;
+}
+.contenedor-inscripcion {
+  position: relative;
+  z-index: 2;
+  max-width: 500px;
+  margin: 120px auto;
+  padding: 30px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 2px solid limegreen;
+  border-radius: 10px;
+  box-shadow: 0 0 15px limegreen;
+  color: limegreen;
+  text-align: center;
+  font-family: 'Press Start 2P', monospace;
+}
+
+.contenedor-inscripcion input,
+.contenedor-inscripcion select {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  background: black;
+  color: limegreen;
+  border: 2px solid limegreen;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+.contenedor-inscripcion button {
+  padding: 10px 20px;
+  background: limegreen;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contenedor-inscripcion button:hover {
+  background: black;
+  color: limegreen;
+  border: 2px solid limegreen;
+}

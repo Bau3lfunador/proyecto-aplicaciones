@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Incripcion - Especialidad Informática</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body class="matrix-fondo">
+  <canvas id="matrix"></canvas>
+
+  <header>
+    <h1>Incripcion - Especialidad Informática</h1>
+    <div id="contador"></div>
+    <nav>
+    <a href="index.html">Inicio</a>
+    <a href="preguntas.html">Preguntas frecuentes</a>
+    <a href="plan.html">Plan de Estudios</a>
+    <a href="login.html">Iniciar Sesión</a>
+    <a href="inscripcion.html">Inscripción</a>
+  </nav>
+  </header>
+  <div class="contenedor-inscripcion">
+    <h2>¡Sumate a nuestras clases prácticas de Informática!</h2>
+    <p class="descripcion">
+      Elegí tu curso favorito y aprendé con nosotros sobre programación, desarrollo de software y herramientas modernas.
+    </p>
+
+    <form class="formulario-inscripcion" id="form-inscripcion">
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Ej: tobo doc" required>
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" placeholder="ejemplo@gmail.com" required>
+
+      <label for="curso">Seleccioná el curso:</label>
+      <select id="curso" name="curso" required>
+        <option value="">-- Elegí una opción --</option>
+        <option value="visualstudio">Visual Studio (Introducción a la programación)</option>
+        <option value="c++">C++ (Fundamentos y algoritmos)</option>
+        <option value="python">Python (Automatización y lógica)</option>
+        <option value="web">HTML, CSS y JavaScript (Desarrollo Web)</option>
+      </select>
+
+      <label for="mensaje">Contanos por qué te interesa el curso:</label>
+      <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribí aquí tu motivación..." required></textarea>
+
+      <button type="submit" class="btn-inscribirme">Inscribirme</button>
+    </form>
+  </div>
+
+  <script src="login.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

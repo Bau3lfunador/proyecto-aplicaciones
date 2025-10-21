@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Iniciar Sesión - Especialidad Informática</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="login.css">
+
+</head>
+<body>
+<header>
+    <h1>ExpoTec Técnica 5 - Informática</h1>
+    <div id="contador"></div>
+    <nav>
+    <a href="index.html">Inicio</a>
+    <a href="preguntas.html">Preguntas frecuentes</a>
+    <a href="plan.html">Plan de Estudios</a>
+    <a href="login.html">Iniciar Sesión</a>
+    <a href="inscripcion.html">Inscripción</a>
+  </nav>
+</header>
+  <canvas id="matrix"></canvas>
+
+  <div class="login-container">
+ 
+  <div class="bienvenida">
+    <h2>¡Bienvenido! Preparate para iniciar sesión</h2>
+  </div>
+
+    <div class="botones-login">
+      <button id="btn-login" class="activo">Iniciar Sesión</button>
+      <button id="btn-registro">Registrarse</button>
+    </div>
+
+    <form id="login-form" class="formulario">
+      <label for="login-email">Correo electrónico:</label>
+      <input type="email" id="login-email" placeholder="ejemplo@gmail.com" required>
+
+      <label for="login-password">Contraseña:</label>
+      <input type="password" id="login-password" placeholder="Tu contraseña" required>
+
+      <a href="#" class="olvide">¿Olvidaste tu contraseña?</a>
+
+      <button type="submit">Iniciar Sesión</button>
+    </form>
+
+    <form id="registro-form" class="formulario">
+      <label for="registro-email">Correo electrónico:</label>
+      <input type="email" id="registro-email" placeholder="ejemplo@gmail.com" required>
+
+      <label for="registro-password">Contraseña:</label>
+      <input type="password" id="registro-password" placeholder="Crea una contraseña" required>
+
+      <label for="registro-telefono">Número de teléfono:</label>
+      <input type="tel" id="registro-telefono" placeholder="Ej: 223-555-1234" required>
+
+      <button type="submit">Registrarse</button>
+    </form>
+  </div>
+
+  <script src="login.js"></script>
+  <script src="script.js"></script>
+  <script src="inscripcion.js"></script>
+</body>
+</html>
